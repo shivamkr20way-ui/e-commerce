@@ -1,4 +1,4 @@
-# KartBazaar E-commerce App
+#  E-commerce App
 
 ## Setup
 
